@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+
+# Archivos de entorno
+.env
+
+# Carpeta de producción
+build/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

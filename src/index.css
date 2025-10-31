@@ -1,0 +1,11 @@
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.bg-dark {
+  background-color: #121212 !important;
+}
+
+.text-light {
+  color: #f8f9fa !important;
+}
