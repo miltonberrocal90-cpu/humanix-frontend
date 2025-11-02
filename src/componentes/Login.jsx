@@ -11,7 +11,7 @@ function Login() {
     const { email, password } = data;
 
     try {
-      const res = await axios.post('http://localhost:4000/auth/login', {
+      const res = await axios.post('https://humanix-backend.onrender.com/auth/login', {
         email,
         password
       });
@@ -38,7 +38,7 @@ function Login() {
             {...register('email')}
             type="email"
             className="form-control"
-            placeholder="admin@humanix.com"
+            placeholder="Correo electrónico"
             required
           />
         </div>
