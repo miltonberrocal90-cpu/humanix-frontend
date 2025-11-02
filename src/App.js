@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import Navbar from './componentes/Navbar';
 import Dashboard from './componentes/Dashboard';
 import Login from './componentes/Login';
+import Registro from './componentes/Registro';
 import ResumenNomina from './componentes/ResumenNomina';
 import FormularioEmpleado from './componentes/FormularioEmpleado';
 import FormularioContrato from './componentes/FormularioContrato';
@@ -31,6 +32,7 @@ function App() {
             }
           />
           <Route path="/login" element={<Login />} />
+          <Route path="/registro" element={<Registro />} />
           <Route
             path="/resumen-nomina"
             element={
